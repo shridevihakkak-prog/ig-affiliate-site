@@ -72,3 +72,5 @@ footer { max-width:1040px; margin:0 auto; padding: 1.5rem 1.25rem 7rem; color:va
 .ownhead { font-size:1.15rem; margin:.2rem 0 .15rem; }
 .ownnote { margin:0 0 .8rem; color:var(--muted, #666); font-size:.92rem; }
 .card.own { border-color: var(--accent); border-width:2px; }
+.ownbooks .cards { margin: .75rem 0 .5rem; }
+.pickshead { font-size:1.15rem; margin:1.5rem 0 0; }
