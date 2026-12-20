@@ -41,7 +41,7 @@
       var a = JSON.parse(b.dataset.item).asin;
       var inBasket = items.some(function (it) { return it.asin === a; });
       b.classList.toggle("in", inBasket);
-      b.textContent = inBasket ? "In basket ✓" : "Add to basket";
+      b.textContent = inBasket ? "In basket ✓" : "+ Basket";
     });
   }
 
@@ -55,4 +55,22 @@
   });
   box.querySelector(".clear").addEventListener("click", function () { items = []; save(items); });
   render(items);
+
+  // "Saw Pick No. 7 in a post?" -> jump straight to card 7.
+  var jump = main.querySelector(".jump");
+  if (jump) {
+    jump.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      var n = parseInt(jump.querySelector("input").value, 10);
+      var card = document.getElementById("pick-" + n);
+      var msg = jump.querySelector(".jumpmsg");
+      if (card) {
+        msg.textContent = "";
+        location.hash = "pick-" + n;
+        card.scrollIntoView({ behavior: "smooth", block: "start" });
+      } else {
+        msg.textContent = n ? "Pick No. " + n + " is not on this page." : "";
+      }
+    });
+  }
 })();

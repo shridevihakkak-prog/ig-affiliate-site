@@ -56,3 +56,15 @@ footer { max-width:1040px; margin:0 auto; padding: 1.5rem 1.25rem 7rem; color:va
 .disclosure { color:var(--ink); font-weight:600; }
 .small, .credit { font-size:.8rem; }
 @media (max-width: 520px) { .basket { flex-direction:column; align-items:stretch; } .bbtns { justify-content:flex-end; } }
+.topnote { font-size:.85rem; color:var(--muted); margin:.75rem 0 0; }
+.jump { display:flex; flex-wrap:wrap; gap:.5rem; align-items:center; margin:1rem 0 0; padding:.8rem 1rem;
+        background:#fff; border:1px solid var(--line); border-radius:14px; }
+.jump label { font-weight:600; }
+.jump input { width:6.5rem; font:inherit; font-size:1.1rem; padding:.45rem .7rem; border:2px solid var(--line); border-radius:10px; }
+.jump input:focus { outline:none; border-color:var(--accent); }
+.jump button { background:var(--accent); color:#fff; font-weight:700; }
+.jumpmsg { color:var(--muted); font-size:.9rem; }
+.new { background:var(--accent); color:#fff; border-radius:999px; padding:.05rem .5rem; font-size:.72rem; margin-left:.35rem; }
+.view { background:var(--accent); color:#fff; text-decoration:none; font-weight:700; border-radius:999px; padding:.6rem 1.15rem; }
+.add { background:#efe9e0; color:var(--ink); font-weight:600; }
+.add.in { background:var(--ink); color:#fff; }
