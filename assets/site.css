@@ -77,3 +77,7 @@ footer { max-width:1040px; margin:0 auto; padding: 1.5rem 1.25rem 7rem; color:va
 /* Disclosure: quiet but readable (owner, 21 Dec 2026). Not hidden: Amazon requires it to be clear. */
 .listnote { font-size:.8rem; color:#8a817a; margin:-5rem 0 5.5rem; }
 footer .disclosure { font-size:.8rem; color:#8a817a; }
+
+/* The owner's promise: highlighted under the menu on every page. */
+.promise { margin: 0; padding: 14px 18px; background: #ffe08a; color: #2a1c00; text-align: center; font-size: 1.05rem; line-height: 1.4; text-wrap: balance; }
+.promise b { font-weight: 800; }
