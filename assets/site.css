@@ -91,3 +91,30 @@ footer .disclosure { font-size:.8rem; color:#8a817a; }
 .popular { display: inline-block; margin-left: .35rem; padding: .12rem .55rem; border-radius: 999px;
   background: #ffe08a; color: #2a1c00; font-size: .72rem; font-weight: 800; letter-spacing: .02em; text-transform: none; }
 .subhead { margin-top: 2.2rem; padding-top: 1rem; border-top: 2px solid var(--line); }
+/* English Books: author spotlight (neutral; facts and links only). */
+.author { background:#fffaf0; border:1px solid #ead9b5; border-radius:18px; padding:1.2rem 1.2rem 1rem; }
+.author .eyebrow { margin:0; font-size:.75rem; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); }
+.author .ownhead { font-size:1.6rem; margin:.15rem 0 .2rem; }
+.authorpic { width:100%; max-width:760px; display:block; margin:.6rem auto .9rem; border-radius:12px; }
+.authorrow { display:flex; gap:1rem; align-items:center; flex-wrap:wrap; margin:0 0 .6rem; }
+.authorrow .qr { width:132px; height:132px; border-radius:10px; border:1px solid var(--line); background:#fff; }
+.authorrow b { display:block; font-size:1.1rem; }
+.authorrow span { display:block; color:var(--muted); font-size:.9rem; margin:.1rem 0 .6rem; }
+.authorlinks { display:flex; gap:.6rem; flex-wrap:wrap; }
+.iglink { display:inline-block; padding:.55rem 1rem; border-radius:999px; background:#4f3c8f; color:#fff; text-decoration:none; font-weight:700; }
+/* Top photo strip: five generic photos gliding slowly; pauses on touch/hover; still for reduced motion. */
+.strip { overflow:hidden; border-radius:16px; margin: 0 0 .9rem; -webkit-mask-image: linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent); mask-image: linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent); }
+.strip .track { display:flex; gap:10px; width:max-content; animation: glide 38s linear infinite; }
+.strip img { height: 150px; width: 220px; object-fit: cover; border-radius: 12px; display:block; }
+.strip:hover .track, .strip:active .track { animation-play-state: paused; }
+@keyframes glide { from { transform: translateX(0); } to { transform: translateX(calc(-50% - 5px)); } }
+@media (min-width: 720px) { .strip img { height: 190px; width: 280px; } }
+@media (prefers-reduced-motion: reduce) { .strip .track { animation: none; } }
+/* Top photo strip: five generic photos gliding slowly; pauses on touch/hover; still for reduced motion. */
+.strip { overflow:hidden; border-radius:16px; margin: 0 0 .9rem; -webkit-mask-image: linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent); mask-image: linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent); }
+.strip .track { display:flex; gap:10px; width:max-content; animation: glide 38s linear infinite; }
+.strip img { height: 150px; width: 220px; object-fit: cover; border-radius: 12px; display:block; }
+.strip:hover .track, .strip:active .track { animation-play-state: paused; }
+@keyframes glide { from { transform: translateX(0); } to { transform: translateX(calc(-50% - 5px)); } }
+@media (min-width: 720px) { .strip img { height: 190px; width: 280px; } }
+@media (prefers-reduced-motion: reduce) { .strip .track { animation: none; } }
