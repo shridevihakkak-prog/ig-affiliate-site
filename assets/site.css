@@ -90,3 +90,4 @@ footer .disclosure { font-size:.8rem; color:#8a817a; }
 .sample figcaption { font-size: .68rem; color: #b3aca6; margin-top: .25rem; font-style: italic; }
 .popular { display: inline-block; margin-left: .35rem; padding: .12rem .55rem; border-radius: 999px;
   background: #ffe08a; color: #2a1c00; font-size: .72rem; font-weight: 800; letter-spacing: .02em; text-transform: none; }
+.subhead { margin-top: 2.2rem; padding-top: 1rem; border-top: 2px solid var(--line); }
