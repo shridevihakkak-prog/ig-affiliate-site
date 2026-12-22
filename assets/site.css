@@ -81,3 +81,12 @@ footer .disclosure { font-size:.8rem; color:#8a817a; }
 /* The owner's promise: highlighted under the menu on every page. */
 .promise { margin: 0; padding: 14px 18px; background: #ffe08a; color: #2a1c00; text-align: center; font-size: 1.05rem; line-height: 1.4; text-wrap: balance; }
 .promise b { font-weight: 800; }
+/* Highlighted line at the top of a website-only section (Double Beds). */
+.intro { margin: 1rem 0 1.2rem; padding: 14px 18px; border-left: 5px solid var(--accent); background: #eef4f6;
+  border-radius: 10px; font-size: 1.1rem; line-height: 1.45; font-weight: 600; color: #1f3440; }
+/* Double Beds cards: generic sample photo with a very light note, and a highlighted tag. */
+.sample { margin: -.3rem -.35rem .7rem; }
+.sample img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 12px; display: block; }
+.sample figcaption { font-size: .68rem; color: #b3aca6; margin-top: .25rem; font-style: italic; }
+.popular { display: inline-block; margin-left: .35rem; padding: .12rem .55rem; border-radius: 999px;
+  background: #ffe08a; color: #2a1c00; font-size: .72rem; font-weight: 800; letter-spacing: .02em; text-transform: none; }
