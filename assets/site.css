@@ -110,11 +110,12 @@ footer .disclosure { font-size:.8rem; color:#8a817a; }
 @keyframes glide { from { transform: translateX(0); } to { transform: translateX(calc(-50% - 5px)); } }
 @media (min-width: 720px) { .strip img { height: 190px; width: 280px; } }
 @media (prefers-reduced-motion: reduce) { .strip .track { animation: none; } }
-/* Top photo strip: five generic photos gliding slowly; pauses on touch/hover; still for reduced motion. */
-.strip { overflow:hidden; border-radius:16px; margin: 0 0 .9rem; -webkit-mask-image: linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent); mask-image: linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent); }
-.strip .track { display:flex; gap:10px; width:max-content; animation: glide 38s linear infinite; }
-.strip img { height: 150px; width: 220px; object-fit: cover; border-radius: 12px; display:block; }
-.strip:hover .track, .strip:active .track { animation-play-state: paused; }
-@keyframes glide { from { transform: translateX(0); } to { transform: translateX(calc(-50% - 5px)); } }
-@media (min-width: 720px) { .strip img { height: 190px; width: 280px; } }
-@media (prefers-reduced-motion: reduce) { .strip .track { animation: none; } }
+/* Digital Bazaar: named strip, each photo with a small name (owner, 24 Dec 2026). */
+.strip figure { margin:0; position:relative; flex:none; }
+.strip figure figcaption { position:absolute; left:10px; bottom:10px; background:rgba(255,255,255,.92); color:#3b1d12;
+  font-weight:700; font-size:.85rem; padding:4px 11px; border-radius:999px; box-shadow:0 1px 4px rgba(0,0,0,.18); }
+.stripnote { margin:-.55rem 0 .8rem; font-size:.68rem; color:#b3aca6; font-style:italic; text-align:right; }
+/* The promise on every section page (owner, 24 Dec 2026): crisp, highlighted. */
+.usp { margin: 1rem 0 1.1rem; padding: 13px 18px; border-radius: 12px; background: linear-gradient(90deg, #fff6e5, #fffdf8);
+  border: 1px solid #f0dcb4; font-size: 1.08rem; line-height: 1.45; font-weight: 700; color: #3a2a14; }
+.usp .feat { display:block; margin-top:.3rem; font-weight:600; color: var(--accent); }
