@@ -104,12 +104,18 @@ footer .disclosure { font-size:.8rem; color:#8a817a; }
 .iglink { display:inline-block; padding:.55rem 1rem; border-radius:999px; background:#4f3c8f; color:#fff; text-decoration:none; font-weight:700; }
 /* Top photo strip: five generic photos gliding slowly; pauses on touch/hover; still for reduced motion. */
 .strip { overflow:hidden; border-radius:16px; margin: 0 0 .9rem; -webkit-mask-image: linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent); mask-image: linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent); }
-.strip .track { display:flex; gap:10px; width:max-content; animation: glide 38s linear infinite; }
+.strip .track { display:flex; gap:10px; width:max-content; animation: glide 38s linear infinite;
+  will-change: transform; backface-visibility: hidden; }
 /* Strip photos load straight away (never lazy): a sliding strip moves them into view faster than lazy
    loading fetches them, which left empty tiles (owner reported, 24 Dec 2026). Warm tile until loaded. */
 .strip img { height: 150px; width: 220px; object-fit: cover; border-radius: 12px; display:block; background:#efe4d6; }
-.strip:hover .track, .strip:active .track { animation-play-state: paused; }
-@keyframes glide { from { transform: translateX(0); } to { transform: translateX(calc(-50% - 5px)); } }
+/* Pause on hover only with a real mouse. On phones a touch or a scroll used to pause the strip, so it
+   looked frozen (owner, 24 Dec 2026). */
+@media (hover: hover) and (pointer: fine) { .strip:hover .track { animation-play-state: paused; } }
+/* Phones: no edge fade mask (costly to redraw while sliding) and slightly smaller tiles. */
+@media (max-width: 719px) { .strip { -webkit-mask-image: none; mask-image: none; }
+  .strip img { height: 140px; width: 200px; } .strip figure figcaption { font-size: .78rem; } }
+@keyframes glide { from { transform: translate3d(0,0,0); } to { transform: translate3d(calc(-50% - 5px),0,0); } }
 @media (min-width: 720px) { .strip img { height: 190px; width: 280px; } }
 @media (prefers-reduced-motion: reduce) { .strip .track { animation: none; } }
 /* Digital Bazaar: named strip, each photo with a small name (owner, 24 Dec 2026). */
