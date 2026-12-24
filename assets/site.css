@@ -105,7 +105,9 @@ footer .disclosure { font-size:.8rem; color:#8a817a; }
 /* Top photo strip: five generic photos gliding slowly; pauses on touch/hover; still for reduced motion. */
 .strip { overflow:hidden; border-radius:16px; margin: 0 0 .9rem; -webkit-mask-image: linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent); mask-image: linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent); }
 .strip .track { display:flex; gap:10px; width:max-content; animation: glide 38s linear infinite; }
-.strip img { height: 150px; width: 220px; object-fit: cover; border-radius: 12px; display:block; }
+/* Strip photos load straight away (never lazy): a sliding strip moves them into view faster than lazy
+   loading fetches them, which left empty tiles (owner reported, 24 Dec 2026). Warm tile until loaded. */
+.strip img { height: 150px; width: 220px; object-fit: cover; border-radius: 12px; display:block; background:#efe4d6; }
 .strip:hover .track, .strip:active .track { animation-play-state: paused; }
 @keyframes glide { from { transform: translateX(0); } to { transform: translateX(calc(-50% - 5px)); } }
 @media (min-width: 720px) { .strip img { height: 190px; width: 280px; } }
