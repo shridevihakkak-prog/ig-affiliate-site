@@ -127,3 +127,13 @@ footer .disclosure { font-size:.8rem; color:#8a817a; }
 .usp { margin: 1rem 0 1.1rem; padding: 13px 18px; border-radius: 12px; background: linear-gradient(90deg, #fff6e5, #fffdf8);
   border: 1px solid #f0dcb4; font-size: 1.08rem; line-height: 1.45; font-weight: 700; color: #3a2a14; }
 .usp .feat { display:block; margin-top:.3rem; font-weight:600; color: var(--accent); }
+
+/* SEO write-ups (30 Dec 2026): a short keyword paragraph on each card, a buying guide and FAQ */
+.about { margin:.1rem 0 .6rem; font-size:.93rem; line-height:1.5; color:#3d3631; }
+.guide, .faq { max-width: 860px; margin: 0 auto 2rem; padding: 18px 22px; background:#fff; border-radius:14px;
+  box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+.guide h2, .faq h2 { font-size:1.2rem; margin:0 0 .7rem; color: var(--accent); }
+.guide p { line-height:1.6; margin:0 0 .8rem; }
+.faq details { border-top:1px solid #eee3d6; padding:.7rem 0; }
+.faq summary { cursor:pointer; font-weight:600; }
+.faq details p { margin:.5rem 0 0; line-height:1.55; color:#3d3631; }
